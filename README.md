@@ -144,8 +144,8 @@ sign-language-train/
 ### 1️⃣ Clone Repository
 
 ```bash
-git clone https://github.com/yourusername/sign-language-train.git
-cd sign-language-train
+git clone https://github.com/madeeryu/sign-language-training-yoloV8.git
+cd sign-language-training-yoloV8
 ```
 
 ### 2️⃣ Buat Virtual Environment
