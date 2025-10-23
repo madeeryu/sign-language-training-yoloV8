@@ -673,7 +673,7 @@ Distributed under the MIT License. See `LICENSE` for more information.
 
 📧 Email: [ahmadal2404@gmail.com](mailto:ahmadal2404@gmail.com)
 
-🔗 Project Link: [SIBI Sign Language Training](https://github.com/yourusername/sign-language-train)
+🔗 Project Link: [SIBI Sign Language Training](https://github.com/madeeryu/sign-language-training-yoloV8.git)
 
 ---
 
