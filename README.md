@@ -25,8 +25,24 @@
 ### 📈 Training Metrics
 <img src="assets/results.png" alt="Training Results" width="90%">
 
-### 🎯 Confusion Matrix
-<img src="assets/confusion_matrix.png" alt="Confusion Matrix" width="70%">
+### 🎯 Confusion Matrix & Validation
+
+<table>
+<tr>
+<td width="25%"><img src="assets/confusion_matrix.png" alt="Confusion Matrix" width="100%"></td>
+<td width="25%"><img src="assets/confusion_matrix_normalized.png" alt="Normalized Matrix" width="100%"></td>
+<td width="25%"><img src="assets/BoxR_curve.png" alt="Recall Curve" width="100%"></td>
+<td width="25%"><img src="assets/BoxPR_curve.png" alt="Recall Curve" width="100%"></td>
+<td width="25%"><img src="assets/val_batch0_pred.jpg" alt="Validation Predictions" width="100%"></td>
+</tr>
+<tr>
+<td align="center"><b>Confusion Matrix</b></td>
+<td align="center"><b>Normalized Matrix</b></td>
+<td align="center"><b>Recall Curve</b></td>
+<td align="center"><b>Predictions Recall Curve</b></td>
+<td align="center"><b>Val Predictions</b></td>
+</tr>
+</table>
 
 ### 🎥 Real-time Detection Demo
 <img src="assets/realtime-demo.gif" alt="Real-time Detection" width="70%">
